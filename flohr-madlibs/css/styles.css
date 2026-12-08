@@ -1,0 +1,36 @@
+header{
+    background-image: url("../images/winter.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.color{
+    background-color: blueviolet;
+
+
+
+
+}
+
+.customHeight{
+    height:40vh;
+}
+
+.formCol{
+    border: 6px solid rgba(54, 75, 122, 0.3);
+    box-shadow: 20px 20px 0 rgba(54, 75, 122, 0.3);
+    border-radius: 50px;
+}
+
+.formCol input{
+     border: 5px solid rgba(54, 75, 122, 0.3);
+     border-radius: 50px;
+}
+.btn{
+    border-radius: 50px;
+    box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.64);
+}
+.form-check-input:checked {
+    background-color: rgba(54, 75, 122, 0.7);
+    border-color: rgba(54, 75, 122, 0.7);   
+}
